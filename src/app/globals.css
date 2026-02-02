@@ -1,26 +1,228 @@
-@import "tailwindcss";
-
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+    --background: #ffffff;
+    --foreground: #171717;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: "DM Sans", "Lexend", sans-serif !important;
+}
+
+.sub-menus ul.sub-dw-menu {
+    position: absolute;
+    right: -100%;
+    background-color: #fff;
+    top: 0;
+    box-shadow: 11px 0px 19px 0 #0000001a;
+    border-radius: 5px;
+    width: 324px;
+    display: none;
+}
+
+.sub-menus:hover ul.sub-dw-menu {
+    display: block;
+}
+
+.navbar .navbar-nav .dropdown.dropdown-with-icon .dropdown-menu {
+    padding: 0 !important;
+}
+
+.navbar .navbar-nav .dropdown.dropdown-with-icon .dropdown-menu li a {
+    padding: 15px 30px 15px 20px !important;
+}
+
+.navbar .navbar-nav .dropdown.dropdown-with-icon .dropdown-menu li a:hover:before {
+    right: 20px !important;
+}
+
+
+ul.infoGraphic li {
+    position: relative;
+    width: calc(25% - 20px);
+    background: none !important;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.step-num-box {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.step-icon {
+    background: #ffffff;
+    width: 140px;
+    height: 140px;
+    position: relative;
+    border: 3px solid #f8f8f8;
+    border-radius: 50%;
+    line-height: 140px;
+    font-size: 40px;
+    text-align: center;
+    color: #1c1d3e;
+}
+
+.step-num {
+    background: #fff;
+    border-radius: 50%;
+    box-shadow: 0 12px 20px 0 rgba(117, 178, 240, 0.4);
+    color: #104291;
+    display: inline-block;
+    font-size: 18px;
+    font-weight: 600;
+    height: 50px;
+    right: 0;
+    line-height: 55px;
+    position: absolute;
+    text-align: center;
+    top: 0;
+    width: 50px;
+}
+
+.step-icon span {
+    position: relative;
+}
+
+.step-icon span::before {
+    background: #d4f8e6;
+    bottom: 0;
+    right: -10px;
+}
+
+.step-icon span::after {
+    background: #cdf3f6;
+    height: 25px;
+    left: -10px;
+    top: 5px;
+    width: 25px;
+}
+
+.step-desc h6 {
+    font-size: 20px;
+    color: #000;
+}
+
+ul.infoGraphic {
+    width: 88%;
+    margin: 0 auto;
+    row-gap: 100px;
+}
+
+ul.infoGraphic li:nth-child(even) {
+    margin-top: -60px;
+}
+
+.afer-shape {
+    position: relative;
+}
+
+.afer-shape::after,
+.before-shape::before {
+    width: 100%;
+    position: absolute;
+    height: 1px;
+    border: dashed 1px #d9d9d9;
+    content: '';
+
+    z-index: -1;
+}
+
+.afer-shape::after {
+    transform: skew(2deg,
+            150deg);
+    top: 42px;
+    left: 54%;
+}
+
+.before-shape::before {
+    transform: skew(2deg,
+            211deg);
+    top: 110px;
+    left: 55%;
+}
+
+
+.home-title span {
+    color: #ffc100;
+    display: inline-block;
+    font-weight: 700;
+    text-shadow: 1px 3px 1px #000000;
+}
+
+.mob-title {
+    display: none;
+}
+
+@keyframes color {
+    from {
+        background-position: 0% 50%;
+    }
+
+    to {
+        background-position: 100% 50%;
+    }
+}
+
+@media screen and (max-width:991px) {
+    ul.infoGraphic li {
+        width: calc(50% - 20px) !important;
+        background: none !important;
+        margin-bottom: 50px;
+    }
+
+    ul.infoGraphic {
+        width: 100%;
+        margin: 0 auto;
+        row-gap: 70px;
+        flex-wrap: wrap;
+    }
+
+    .before-shape::before {
+        display: none;
+    }
+}
+
+@media screen and (max-width:576px) {
+    ul.infoGraphic li {
+        width: 100% !important;
+        background: none !important;
+        margin-bottom: 0px !important;
+    }
+
+    .mob-title {
+        font-size: 45px;
+        display: block;
+        text-align: center;
+        font-weight: 600;
+        color: #000;
+        margin-bottom: 48px;
+    }
+
+    .afer-shape::after {
+        display: none;
+    }
+
+    ul.infoGraphic li:nth-child(even) {
+        margin-top: 0 !important;
+    }
+
+    ul.infoGraphic {
+        row-gap: 15px !important;
+    }
+}
+
+#page-transition {
+  position: fixed;
+  inset: 0;
+  background: #ffffff; /* match your site bg */
+  opacity: 0;
+  pointer-events: none;
+  z-index: 99999;
+  transition: opacity 0.15s ease;
+}
+
+#page-transition.active {
+  opacity: 1;
 }

@@ -1,0 +1,92 @@
+.my-icon {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    font-size: 56px;
+    stroke-width: 0;
+    stroke: #fff;
+    fill: #fff;
+}
+
+.call-icon {
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: 22%;
+    right: 5%;
+}
+
+.wave {
+    animation: waveIn 1.2s infinite ease-out;
+    transform-origin: 50% 50%;
+}
+
+.wave-sm {
+    animation-delay: .3s;
+}
+
+.wave-md {
+    animation-delay: .45s;
+}
+
+.wave-lg {
+    animation-delay: .6s;
+}
+
+@keyframes waveIn {
+    from {
+        opacity: 0;
+        transform: scale(.3) translate(-20px, 10px);
+    }
+
+    50% {
+        transform: translate(0, 0);
+        opacity: 1;
+    }
+}
+
+.icon-extra-medium {
+    color: #ffc000;
+}
+
+@media screen and (max-width:1299px) {
+    .blockquote-style-04 .blockquote-img img {
+        margin-top: -82px !important;
+    }
+}
+
+@media screen and (max-width:1199px) {
+    .blockquote-style-04 .blockquote-img img {
+        margin-top: -103px;
+    }
+
+    .feature-box.text-start {
+        align-items: center !important;
+    }
+}
+
+@media screen and (max-width:991px) {
+    .blockquote-style-04 .blockquote-img img {
+        margin-top: 0 !important;
+    }
+
+    .blockquote-style-04 .blockquote-content {
+        padding-left: 16%;
+    }
+}
+
+@media screen and (max-width:767px) {
+    .md-pt-50px {
+        padding-top: 0px !important;
+    }
+
+    h6.Turning-Ideas {
+        text-align: center !important;
+    }
+}
+
+@media screen and (max-width:575px) {
+    .blockquote-style-04 .blockquote-content {
+        padding-left: 8%;
+    }
+}

@@ -1,0 +1,281 @@
+.job-header {
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.job-content {
+    text-align: left;
+    margin-top: 30px;
+}
+
+.oppnning-icons {
+    column-gap: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    margin-top: 16px;
+    align-items: center;
+}
+
+.job-header .text {
+    width: 50%;
+}
+
+/* HEADER */
+.job-header h2 {
+    font-size: 34px;
+    font-weight: 700;
+    margin-bottom: 0px;
+}
+
+.job-tags {
+    font-size: 15px;
+    color: #7c7c7c;
+
+}
+
+.job-tags span {
+    margin-right: 15px;
+}
+
+.job-buttons {
+    margin-bottom: 35px;
+}
+
+.btn-outline {
+    padding: 10px 22px;
+    border: 1px solid #cfcfcf;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #333;
+    margin-right: 15px;
+}
+
+.btn-primary {
+    padding: 10px 28px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+/* LAYOUT */
+.job-body {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.oppnning-icons p {
+    white-space: nowrap;
+}
+
+
+.job-content h2 {
+    margin-top: 25px;
+    font-size: 22px;
+}
+
+.job-content ul {
+    margin-top: 15px;
+    padding-left: 20px;
+    line-height: 1.7;
+}
+
+.job-content ul li {
+    margin-bottom: 10px;
+    list-style: square;
+}
+
+/* SIDEBAR */
+.job-sidebar {
+    width: 40%;
+    background: #ffffff;
+    padding: 20px 25px;
+    border-left: 1px solid #eff0f6;
+    text-align: left;
+}
+
+.form-padding {
+    margin: 0 -8px;
+    padding: 60px !important;
+}
+
+.sidebar-box h4 {
+    color: #5b5b60;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 3px;
+
+}
+
+.sidebar-box {
+    margin-bottom: 12px;
+}
+
+.simmilor-position {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 24px;
+}
+
+.mobile-view {
+    display: none;
+    text-align: start;
+}
+
+a.btn-outline.mfp-close {
+    position: static;
+    font-size: 16px;
+}
+
+.sidebar-box p {
+    font-size: 16px;
+    margin: 0;
+    color: #74788d;
+}
+
+.skills-button {
+    background-color: #f7f8fa !important;
+    border: 1px solid #ebedf2 !important;
+    border-radius: 4px !important;
+    color: #74788d !important;
+    cursor: text !important;
+}
+
+
+
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .job-body {
+        flex-direction: column;
+    }
+
+    .job-content,
+    .job-sidebar {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width:1199px) {
+    .job-sidebar {
+        width: 70%;
+    }
+
+    @media screen and (max-width:991px) {
+        .form-padding {
+            margin: 0 -25px;
+            padding: 30px !important;
+        }
+
+        .job-header h2 {
+            font-size: 26px;
+            margin-bottom: -10px;
+        }
+
+        .job-body {
+
+            gap: 0px;
+        }
+
+        .desctop-view {
+            display: none;
+        }
+
+        .mobile-view {
+            display: block;
+        }
+
+        .job-content ul {
+            margin-bottom: 0;
+        }
+    }
+
+    @media screen and (max-width:767px) {
+        .feature-box-content {
+            text-align: center;
+        }
+
+        .oppnning-icons {
+            justify-content: center;
+            column-gap: 18px;
+            display: flex;
+            flex-wrap: wrap;
+            width: 100%;
+            margin-top: 16px;
+            align-items: center;
+        }
+
+        .job-sidebar {
+            width: 100%;
+            border: none;
+            padding: 0;
+        }
+
+        .modal-popup-main {
+            position: relative;
+            padding: 0 !important;
+        }
+    }
+
+    @media screen and (max-width:575px) {
+        .job-header {
+            text-align: left;
+            display: flex;
+            align-items: flex-start;
+            flex-direction: column;
+        }
+
+        .job-header .text {
+            width: 100%;
+        }
+
+        .job-buttons {
+            margin-bottom: 0;
+            margin-top: 20px;
+        }
+
+        .job-content {
+            margin-top: 15px;
+        }
+
+        .job-header h2 {
+            font-size: 20px;
+        }
+    }
+
+    @media screen and (max-width:479px) {
+        .job-header .text {
+            width: 100%;
+            text-align: start;
+        }
+
+        .text>.oppnning-icons {
+            justify-content: left !important;
+        }
+
+        .oppnning-icons {
+            justify-content: center;
+        }
+
+        a.btn-outline.mfp-close {
+            font-size: 13px !important;
+            padding: 6px 8px !important;
+        }
+
+        .btn-primary {
+            font-size: 13px !important;
+            padding: 6px 10px !important;
+        }
+
+        .job-sidebar {
+            width: 100%;
+            border: none;
+            padding: 0;
+        }
+    }
+}

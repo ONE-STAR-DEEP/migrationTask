@@ -1,0 +1,16 @@
+.process-step-style-10 {
+    border-radius: 12px;
+    padding: 46px !important;
+    box-shadow: 0 0 5px #ccc;
+    margin: 0 5%;
+}
+
+.services-padding .container-fluid {
+    padding: 0 7% !important;
+}
+
+.parallax-bg {
+  background-attachment: fixed;
+  background-size: cover;
+  background-position: center;
+}

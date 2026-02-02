@@ -1,0 +1,184 @@
+.big-section .container-fluid {
+    padding: 0 120px;
+}
+
+.one-third-screen {
+    height: 605px !important;
+}
+
+.process-step-style-10 {
+    border-radius: 12px;
+    padding: 46px !important;
+    box-shadow: 0 0 5px #ccc;
+    margin: 0 5%;
+    margin-left: 4%;
+}
+
+.services-padding .container-fluid {
+    padding: 0 7% !important;
+}
+
+.process-step-style-10:nth-child(even) {
+    margin-top: 2% !important;
+}
+
+.process-step-style-10:nth-child(odd) {
+    margin-bottom: 2% !important;
+}
+
+/*Managed it*/
+
+.Keyrisks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.Keyrisks li {
+    list-style: square;
+    width: 48%;
+    margin-bottom: 17px;
+    padding: 14px;
+    box-shadow: 0 2px 3px #ccc;
+    background-color: #fff;
+    line-height: 26px;
+    font-size: 18px;
+}
+
+.Keyrisks.slid li {
+    padding: 0;
+    box-shadow: none;
+    background-color: transparent;
+}
+
+.Keyrisks li::marker {
+    color: #eba800;
+}
+
+.interactive-banner-style-08 h4 {
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 30px;
+    margin-bottom: 10px;
+    color: #484848;
+}
+
+.Keyrisks.slid li {
+    font-size: 16px;
+    width: 100% !important;
+}
+
+.interactive-banner-style-08 {
+    height: 100%;
+    background-color: #fff;
+    color: #8b8b8b;
+    padding: 22px;
+    line-height: 27px;
+    font-size: 16px;
+
+}
+
+.slider-navigation-style-04 i {
+    color: #fff !important;
+}
+
+.slider-navigation-style-04 {
+    background-color: #eba800 !important;
+}
+
+.tab-content h4 {
+    color: #eba800;
+}
+
+.swiper-slide {
+    height: 535px;
+}
+
+.dubble-ul {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.dubble-ul ul {
+    width: 40%;
+}
+
+.tab-style-08 ul .nav-item {
+    border-right: 1px solid lightgray;
+}
+
+.server-logo {
+    display: flex;
+    justify-content: center;
+}
+
+@media screen and (max-width:991px) {
+    .swiper-slide {
+        height: 480px;
+    }
+
+    .tab-style-08 ul .nav-item .nav-link {
+        padding: 25px 3px;
+        font-size: 15px;
+        line-height: 23px;
+    }
+
+}
+
+@media screen and (max-width:767px) {
+    .top-text span {
+        font-size: 16px !important;
+        line-height: 25px;
+    }
+
+    .Keyrisks li {
+        width: 100%;
+    }
+
+    .interactive-banner-style-08 {
+        width: 69%;
+        height: auto;
+
+    }
+
+    .nav-tabs {
+        overflow-x: scroll;
+        white-space: nowrap;
+        flex-wrap: nowrap;
+
+    }
+
+    .tab-style-08 ul .nav-item .nav-link {
+        padding: 25px 16px;
+    }
+
+    .tab-style-08 ul .nav-item {
+        flex-grow: initial;
+        flex-basis: content;
+        width: 100%;
+    }
+
+    .dubble-ul ul {
+        width: 100%;
+    }
+
+    .tab-content h4 {
+        font-size: 22px;
+        margin-bottom: 10px !important;
+    }
+
+}
+
+@media screen and (max-width:575px) {
+    .interactive-banner-style-08 {
+        width: 100%;
+    }
+
+    .swiper-slide {
+        height: auto;
+    }
+}
+
+.nav-bg{
+    background-color: #f8f8f8 !important;
+}
